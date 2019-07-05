@@ -10,9 +10,9 @@
 
 [Trail](https://github.com/davidtstran/davidtstran.github.io/wiki/Trail)
 
-[Pong](https://github.com/davidtstran/davidtstran.github.io/wiki/Pong)
+[Pong](https://github.com/davidtstran/davidtstran.github.io/wiki/Pong-Game)
 
-[Dig](https://github.com/davidtstran/davidtstran.github.io/wiki/Dig)
+[Dig](https://github.com/davidtstran/davidtstran.github.io/wiki/Digging-Game)
 
 [Snake Game](https://github.com/davidtstran/davidtstran.github.io/wiki/Snake-Game)
 
