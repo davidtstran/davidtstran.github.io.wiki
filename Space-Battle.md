@@ -1,6 +1,6 @@
 # [Space Battle](https://davidtstran.github.io/projects/space.html)
 
-Space Fight Style Game (Inspired by Galaga)
+Space Fight Style Game (Inspired by Galaga and Space Invaders)
 
 Ship Flies Around Map [ Shooting is Automatic ] 
 
