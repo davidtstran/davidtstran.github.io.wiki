@@ -1,4 +1,4 @@
-# Snake Game
+# [Snake Game](https://davidtstran.github.io/projects/snake.html)
 
 Attempt at Snake Game
 
