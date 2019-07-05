@@ -1,4 +1,4 @@
-# Pong Game
+# [Pong Game](https://davidtstran.github.io/projects/pong.html)
 
 Rendition of Classic Pong
 
