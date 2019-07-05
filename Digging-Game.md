@@ -1,4 +1,4 @@
-# Digging Game
+# [Digging Game](https://davidtstran.github.io/projects/dig.html)
 
 Inspired by Dig Dug Game
 
