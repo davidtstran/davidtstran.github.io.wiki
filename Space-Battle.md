@@ -1,4 +1,4 @@
-# Space Battle
+# [Space Battle](https://davidtstran.github.io/projects/space.html)
 
 Space Fight Style Game (Inspired by Galaga)
 
