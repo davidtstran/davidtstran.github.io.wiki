@@ -1,7 +1,5 @@
 # Welcome to the davidtstran.github.io wiki!
 
-
-
 Created by David Tan Sang Tran
 
 Software Engineer
@@ -11,7 +9,6 @@ Software Engineer
 - Minor in Mathematics
 
 University of Missouri - Kansas City ( UMKC ) : Graduated December 2019
-
 
 ## Experience
 
