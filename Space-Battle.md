@@ -4,7 +4,7 @@ Space Fight Style Game (Inspired by Galaga)
 
 Ship Flies Around Map [ Shooting is Automatic ] 
 
-Shots Refresh Once an Enemy is Hit or Shot has Exceeded Top of Map [ Closer to Enemy = Faster Attacks ] 
+Shots Refresh Once an Enemy is Hit or Shot has Exceeded Map [ Closer to Enemy = Faster Attacks ] 
 
 Health Bars are Displayed in Bottom Left, Life Indicators in Bottom Right
 
