@@ -1,4 +1,4 @@
-# Trail
+# [Trail](https://davidtstran.github.io/projects/codehs/trail.html)
 
 Ball Bounces Automatically Around Canvas
 
