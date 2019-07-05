@@ -1,4 +1,4 @@
-# Fighters
+# [Fighters](https://davidtstran.github.io/projects/fight.html)
 
 Fighting Style Game for 2 Players
 
