@@ -1,5 +1,24 @@
 # Projects
 
+[Breakout](https://github.com/davidtstran/davidtstran.github.io/wiki/Breakout)
+
+[Drag and Drop](https://github.com/davidtstran/davidtstran.github.io/wiki/Drag-and-Drop)
+
+[Paint Splatter](https://github.com/davidtstran/davidtstran.github.io/wiki/Paint-Splatter)
+
+[Target](https://github.com/davidtstran/davidtstran.github.io/wiki/Target)
+
+[Trail](https://github.com/davidtstran/davidtstran.github.io/wiki/Trail)
+
+[Pong](https://github.com/davidtstran/davidtstran.github.io/wiki/Pong)
+
+[Dig](https://github.com/davidtstran/davidtstran.github.io/wiki/Dig)
+
+[Snake Game](https://github.com/davidtstran/davidtstran.github.io/wiki/Snake-Game)
+
+[Fighters](https://github.com/davidtstran/davidtstran.github.io/wiki/Fighters)
+
+[Space Battle](https://github.com/davidtstran/davidtstran.github.io/wiki/Space-Battle)
 
 ### Code Resources 
 
