@@ -1,0 +1,11 @@
+# Paint Splatter
+
+Randomized Painting Simulation
+
+20 Circles are Created of Various Sizes at Various Locations, Same Color Per Iteration
+
+Program Will Continue to Run Until User Ends
+
+### Controls
+
+Click Mouse Button on Screen to End Painting
