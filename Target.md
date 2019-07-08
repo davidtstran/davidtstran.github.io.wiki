@@ -1,4 +1,4 @@
-# [Target](https://davidtstran.github.io/projects/codehs/target.html)
+# [Target](https://davidtstran.github.io/projects/target.html)
 
 Cross Hair Mouse Control Targetting
 
