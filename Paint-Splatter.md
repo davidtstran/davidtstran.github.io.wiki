@@ -1,4 +1,4 @@
-# [Paint Splatter](https://davidtstran.github.io/projects/codehs/paintsplatter.html)
+# [Paint Splatter](https://davidtstran.github.io/projects/paintsplatter.html)
 
 Randomized Painting Simulation
 
