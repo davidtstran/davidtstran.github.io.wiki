@@ -1,4 +1,4 @@
-# [Breakout](https://davidtstran.github.io/projects/codehs/breakout.html)
+# [Breakout](https://davidtstran.github.io/projects/breakout.html)
 
 Classic Brick Breaker Style Game
 
