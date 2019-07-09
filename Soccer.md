@@ -8,4 +8,6 @@ Players Move Around Field ( Cannot Pass Goal Lines )
 
 Press Start to Begin 
 
-Movement: W/↑ for Up | A/← for Left | S/↓ for Down | D/→ for Right
+Red/Left Player Movement: W for Up | A for Left | D for Right | S for Down 
+
+Blue/Right Player Movement: ↑ for Up | ← for Left | → for Right | ↓ for Down
