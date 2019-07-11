@@ -20,6 +20,8 @@
 
 [Space Battle](https://github.com/davidtstran/davidtstran.github.io/wiki/Space-Battle)
 
+[Soccer](https://github.com/davidtstran/davidtstran.github.io/wiki/Soccer)
+
 ### Code Resources 
 
 https://ajax.googleapis.com/ajax/libs/jquery/2.1.4/jquery.min.js 
