@@ -22,6 +22,8 @@
 
 [Soccer](https://github.com/davidtstran/davidtstran.github.io/wiki/Soccer)
 
+[Platformer](https://github.com/davidtstran/davidtstran.github.io/wiki/Platformer)
+
 ### Code Resources 
 
 https://ajax.googleapis.com/ajax/libs/jquery/2.1.4/jquery.min.js 
