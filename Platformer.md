@@ -8,6 +8,4 @@ Moves Throughout Level (Screen Changes)
 
 Press Start to Begin 
 
-Player Movement: W for Up | A for Left | D for Right | S for Down
-
-Player Movement: ↑ for Up | ← for Left | → for Right | ↓ for Down
+Player Movement: W/↑ for Jump | A/← for Left | D/→ for Right | S/↓ for Down
