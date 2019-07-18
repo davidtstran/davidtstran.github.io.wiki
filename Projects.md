@@ -24,6 +24,8 @@
 
 [Platformer](https://github.com/davidtstran/davidtstran.github.io/wiki/Platformer)
 
+[Aquarium](https://github.com/davidtstran/davidtstran.github.io/wiki/Aquarium)
+
 ### Code Resources 
 
 https://ajax.googleapis.com/ajax/libs/jquery/2.1.4/jquery.min.js 
