@@ -6,4 +6,4 @@ Fish Moves Back and Forth at Same Height Level
 
 ### Controls
 
-Click Mouse to Drop Food
+Click Mouse to Drop Food ( Can Only be Dropped Above Tank )
