@@ -28,6 +28,8 @@
 
 [Clock](https://github.com/davidtstran/davidtstran.github.io/wiki/Clock)
 
+[Weather](https://github.com/davidtstran/davidtstran.github.io/wiki/Weather)
+
 ### Code Resources 
 
 https://ajax.googleapis.com/ajax/libs/jquery/2.1.4/jquery.min.js 
