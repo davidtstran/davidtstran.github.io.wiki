@@ -1,3 +1,3 @@
-# [Weather](https://davidtstran.github.io/projects/Weather.html)
+# [Weather](https://davidtstran.github.io/projects/weather.html)
 
 Weather
