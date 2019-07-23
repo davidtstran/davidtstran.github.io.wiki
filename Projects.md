@@ -26,6 +26,8 @@
 
 [Aquarium](https://github.com/davidtstran/davidtstran.github.io/wiki/Aquarium)
 
+[Clock](https://github.com/davidtstran/davidtstran.github.io/wiki/Clock)
+
 ### Code Resources 
 
 https://ajax.googleapis.com/ajax/libs/jquery/2.1.4/jquery.min.js 
