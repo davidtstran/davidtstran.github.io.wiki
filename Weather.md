@@ -1,12 +1,14 @@
 # [Weather](https://davidtstran.github.io/projects/weather.html)
 
-Weather [Insert City // Default to KC]
+Weather Application
 
 Uses OpenWeatherMap Data
 
-Day/Night
+Insert Name of City to Get Information
 
-Clear/Cloudy
+Background Represents Current Weather for that City
+
+Time of Day / Clear&Cloudy Skies
 
 Precipitation
 
