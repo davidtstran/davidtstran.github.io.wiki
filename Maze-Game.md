@@ -1,4 +1,4 @@
-# [Maze Game](https://davidtstran.github.io/projects/maze.html)
+# [Maze Game](https://davidtstran.github.io/projects/intro/maze.html)
 
 Inspired by Pac-Man
 
