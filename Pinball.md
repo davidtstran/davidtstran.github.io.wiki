@@ -7,4 +7,4 @@ Press Button to Open Game in Separate Window
 
 ### Controls
 
-Move Paddles: A/← for Left Paddle | D/→ for Right Paddle
+Move Paddles: A/← for Left Paddle | D/→ for Right Paddle | SPACE/S/↓ for Ball 
