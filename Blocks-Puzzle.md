@@ -1,4 +1,4 @@
-# [Tile Puzzle](https://davidtstran.github.io/projects/intro/puzzle.html)
+# [Blocks Puzzle](https://davidtstran.github.io/projects/intro/puzzle.html)
 
 Inspired by Tetris
 
