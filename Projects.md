@@ -32,6 +32,8 @@
 
 [Maze Game](https://github.com/davidtstran/davidtstran.github.io/wiki/Maze-Game)
 
+[Tile Puzzle](https://github.com/davidtstran/davidtstran.github.io/wiki/Tile-Puzzle)
+
 ### Code Resources 
 
 jQuery: https://ajax.googleapis.com/ajax/libs/jquery/2.1.4/jquery.min.js // https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js
