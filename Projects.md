@@ -32,7 +32,7 @@
 
 [Maze Game](https://github.com/davidtstran/davidtstran.github.io/wiki/Maze-Game)
 
-[Tile Puzzle](https://github.com/davidtstran/davidtstran.github.io/wiki/Tile-Puzzle)
+[Blocks Puzzle](https://github.com/davidtstran/davidtstran.github.io/wiki/Blocks-Puzzle)
 
 ### Code Resources 
 
