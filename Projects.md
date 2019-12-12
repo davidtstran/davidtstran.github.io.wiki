@@ -1,40 +1,40 @@
 # Projects ( Ordered by Release )
 
-[Breakout](https://github.com/davidtstran/davidtstran.github.io/wiki/Breakout)
+1. [Breakout](https://github.com/davidtstran/davidtstran.github.io/wiki/Breakout)
 
-[Drag and Drop](https://github.com/davidtstran/davidtstran.github.io/wiki/Drag-and-Drop)
+2. [Drag and Drop](https://github.com/davidtstran/davidtstran.github.io/wiki/Drag-and-Drop)
 
-[Paint Splatter](https://github.com/davidtstran/davidtstran.github.io/wiki/Paint-Splatter)
+3. [Paint Splatter](https://github.com/davidtstran/davidtstran.github.io/wiki/Paint-Splatter)
 
-[Target](https://github.com/davidtstran/davidtstran.github.io/wiki/Target)
+4. [Target](https://github.com/davidtstran/davidtstran.github.io/wiki/Target)
 
-[Trail](https://github.com/davidtstran/davidtstran.github.io/wiki/Trail)
+5. [Trail](https://github.com/davidtstran/davidtstran.github.io/wiki/Trail)
 
-[Pong](https://github.com/davidtstran/davidtstran.github.io/wiki/Pong-Game)
+6. [Pong](https://github.com/davidtstran/davidtstran.github.io/wiki/Pong-Game)
 
-[Dig](https://github.com/davidtstran/davidtstran.github.io/wiki/Digging-Game)
+7. [Dig](https://github.com/davidtstran/davidtstran.github.io/wiki/Digging-Game)
 
-[Snake Game](https://github.com/davidtstran/davidtstran.github.io/wiki/Snake-Game)
+8. [Snake Game](https://github.com/davidtstran/davidtstran.github.io/wiki/Snake-Game)
 
-[Fighters](https://github.com/davidtstran/davidtstran.github.io/wiki/Fighters)
+9. [Fighters](https://github.com/davidtstran/davidtstran.github.io/wiki/Fighters)
 
-[Space Battle](https://github.com/davidtstran/davidtstran.github.io/wiki/Space-Battle)
+10. [Space Battle](https://github.com/davidtstran/davidtstran.github.io/wiki/Space-Battle)
 
-[Soccer](https://github.com/davidtstran/davidtstran.github.io/wiki/Soccer)
+11. [Soccer](https://github.com/davidtstran/davidtstran.github.io/wiki/Soccer)
 
-[Platformer](https://github.com/davidtstran/davidtstran.github.io/wiki/Platformer)
+12. [Platformer](https://github.com/davidtstran/davidtstran.github.io/wiki/Platformer)
 
-[Aquarium](https://github.com/davidtstran/davidtstran.github.io/wiki/Aquarium)
+13. [Aquarium](https://github.com/davidtstran/davidtstran.github.io/wiki/Aquarium)
 
-[Clock](https://github.com/davidtstran/davidtstran.github.io/wiki/Clock)
+14. [Clock](https://github.com/davidtstran/davidtstran.github.io/wiki/Clock)
 
-[Weather](https://github.com/davidtstran/davidtstran.github.io/wiki/Weather)
+15. [Weather](https://github.com/davidtstran/davidtstran.github.io/wiki/Weather)
 
-[Maze Game](https://github.com/davidtstran/davidtstran.github.io/wiki/Maze-Game)
+16. [Maze Game](https://github.com/davidtstran/davidtstran.github.io/wiki/Maze-Game)
 
-[Blocks Puzzle](https://github.com/davidtstran/davidtstran.github.io/wiki/Blocks-Puzzle)
+17. [Blocks Puzzle](https://github.com/davidtstran/davidtstran.github.io/wiki/Blocks-Puzzle)
 
-[Tron](https://github.com/davidtstran/davidtstran.github.io/wiki/Tron)
+18. [Tron](https://github.com/davidtstran/davidtstran.github.io/wiki/Tron)
 
 ### Code Resources 
 
