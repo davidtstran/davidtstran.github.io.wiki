@@ -1,4 +1,4 @@
-# Projects ( Ordered by Release )
+# Projects ( Ordered by Release from Oldest to Newest )
 
 1. [Breakout](https://github.com/davidtstran/davidtstran.github.io/wiki/Breakout)
 
